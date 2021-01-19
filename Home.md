@@ -11,7 +11,7 @@ Want to do both? Why not?
 
 ***
 
-We have a lot of channels on slack please watch this video for an overview of what's available on slack where to ask questions related to your technology or area of inquiry. [like to video]
+We have a lot of channels on slack please watch this video for an overview of what's available on slack and where to ask questions related to your technology or area of inquiry. [like to video]
 
 Our process for developing and improving the Coding Coach website:
 
@@ -23,7 +23,8 @@ Our process for developing and improving the Coding Coach website:
     - inVision [link here](#) in the process of moving this to Figma
 
 ## 02 Approved stuff / production
-- issues will be created from our bi-weekly Sprints for either front or back-end join the either or both slack channels
+- New to production? [We have an orientation page for our code for you here](#)
+- Issues will be created on GitHub from our bi-weekly Sprints for either front or back-end.
 - Front-end 
    - Slack channel [link here](#)
    - Front-end Git repository
