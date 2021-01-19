@@ -16,11 +16,11 @@ We have a lot of channels on slack please watch this video for an overview of wh
 Our process for developing and improving the Coding Coach website:
 
 ## 01 Concept stage
-- Come to the steering committee we meet every 2 weeks [slack channel link](#)
- - Write up your ideas in our google docs directory! [link here](#)
- - Design/Wireframes
-   - Figma [link here](#)
-   - inVision [link here](#) process of moving this to Figma
+- Come to the steering committee. We meet every 2 weeks [slack channel link](#)
+- Write up/design your ideas in our google docs directory! [link here](#)
+  - Design/Wireframes
+    - Figma [link here](#)
+    - inVision [link here](#) process of moving this to Figma
 
 ## 02 Approved stuff / production
 - issues will be created from our bi-weekly Sprints for either front or back-end join the either or both slack channels
