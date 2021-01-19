@@ -1,7 +1,7 @@
 # Overviews
-1. [Mentee](#)
-2. [Mentor](#)
+* [Mentee](#)
+* [Mentor](#)
 
 # Contributing process
-1. [Concept overview](#)
-2. [Production overview](#)
+* 01 [Concept overview](#)
+* 02 [Production overview](#)
