@@ -6,7 +6,7 @@ We hope you find an overview of everything we are out to accomplish.
  We fill the gap between your learning at school / Bootcamp / self-taught and getting real-world experience.
 
 [Mentors](#)
- Gain highly prized skills to teach and mentor skills need to move up into management and senior rolls
+ Gain highly prized skills needed to move up into management and senior rolls
 
 
 We have a lot of channels on slack please watch this video for an overview of what's available on slack where to ask questions related to your technology or area of inquiry. [like to video]
