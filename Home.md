@@ -8,6 +8,8 @@ We hope you find an overview of everything we are out to accomplish.
 [Mentors](#)
  Gain highly prized skills needed to move up into management and senior rolls
 
+Want to do both? Why not?
+
 
 We have a lot of channels on slack please watch this video for an overview of what's available on slack where to ask questions related to your technology or area of inquiry. [like to video]
 
