@@ -3,5 +3,5 @@
 2. [Mentor](#)
 
 # Contributing process
-1. [concept overview](#)
-2. [production overview](#)
+2.1. [Concept overview](#)
+2.2. [Production overview](#)
