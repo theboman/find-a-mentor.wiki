@@ -11,20 +11,24 @@ Want to do both? Why not?
 
 ***
 
-We have a lot of channels on slack please watch this video for an overview of what's available on slack and where to ask questions related to your technology or area of inquiry. [like to video]
+Our slack is quite extensive with an active community so please watch this video for an overview of what's available on slack and where to ask questions related to your technology or area of inquiry. [like to video]
 
 Our process for developing and improving the Coding Coach website:
 
-## 01 Concepting stage
-- Come to the steering committee. We meet every 2 weeks [slack channel link](#)
-- Write up/design your ideas in our google docs directory! [link here](#)
+## 1.0 Concepting stage
+- 1.01 Come to the steering committee. We meet every 2 weeks [slack channel link](#)
+  - [summery of previous meetings](#)
+- 1.02 Write up/design your ideas in our google docs directory! [link here](#)
   - Design/Wireframes
     - Figma [link here](#)
     - inVision [link here](#) in the process of moving this to Figma
 
-## 02 Approved stuff / production
+
+
+## 2.0 Approved stuff / production
 - New to production? [We have an orientation page for our code for you here](#)
-- Issues will be created on GitHub from our bi-weekly Sprints for either front or back-end.
+- 2.01 existing roadmap, design elements finalized
+- 2.02 Issues will be created on GitHub from our bi-weekly Sprints for either front or back-end.
 - Front-end 
    - Slack channel [link here](#)
    - Front-end Git repository
